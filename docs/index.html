@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GitHub Top 10</title>
+<style>
+:root[data-theme="dark"]{--bg:#0d1117;--card:#161b22;--text:#e6edf3;--muted:#8b949e;--accent:#58a6ff;--line:#30363d;--font:system-ui,sans-serif}
+:root[data-theme="light"]{--bg:#f6f8fa;--card:#fff;--text:#1f2328;--muted:#59636e;--accent:#0969da;--line:#d1d9e0;--font:system-ui,sans-serif}
+:root[data-theme="terminal"]{--bg:#000;--card:#0a0f0a;--text:#33ff66;--muted:#1fa347;--accent:#ffd400;--line:#145c2a;--font:ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font);padding:16px}
+main{max-width:860px;margin:0 auto}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px}
+h1{font-size:22px;margin:0}
+.bar{display:flex;gap:6px;flex-wrap:wrap}
+button{background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:6px 12px;font:inherit;cursor:pointer}
+button.on{border-color:var(--accent);color:var(--accent)}
+#updated{color:var(--muted);font-size:13px;margin:0 0 12px}
+ol{list-style:none;margin:0;padding:0}
+li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:8px;display:grid;grid-template-columns:32px 1fr auto;gap:10px;align-items:start}
+.rank{color:var(--muted);font-weight:700}
+a{color:var(--accent);text-decoration:none;font-weight:600;word-break:break-word}
+a:hover{text-decoration:underline}
+.desc{color:var(--muted);font-size:14px;margin:4px 0 0}
+.meta{color:var(--muted);font-size:12px;margin-top:6px}
+.stars{text-align:right;font-size:13px;white-space:nowrap}
+.stars b{display:block;color:var(--accent)}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>GitHub Top 10</h1>
+  <div class="bar" id="themes"></div>
+</header>
+<div class="bar" id="tabs" style="margin-bottom:12px"></div>
+<p id="updated">Loading...</p>
+<ol id="list"></ol>
+</main>
+<script>
+var PERIODS=[["day","Today"],["week","This week"],["month","This month"],["year","This year"]];
+var THEMES=[["dark","Dark"],["light","Light"],["terminal","Terminal"]];
+var data=null,period="day";
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function buttons(id,items,current,onPick){
+  var box=document.getElementById(id);box.innerHTML="";
+  items.forEach(function(it){
+    var b=document.createElement("button");b.textContent=it[1];
+    if(it[0]===current)b.className="on";
+    b.onclick=function(){onPick(it[0])};box.appendChild(b);
+  });
+}
+function setTheme(t){
+  document.documentElement.setAttribute("data-theme",t);
+  try{localStorage.setItem("theme",t)}catch(e){}
+  buttons("themes",THEMES,t,setTheme);
+}
+function render(){
+  buttons("tabs",PERIODS,period,function(p){period=p;render()});
+  var list=document.getElementById("list");list.innerHTML="";
+  var rows=(data&&data[period])||[];
+  if(!rows.length){list.innerHTML='<li><span></span><span>No data for this period yet.</span><span></span></li>';return}
+  rows.forEach(function(r,i){
+    var li=document.createElement("li");
+    var gained=r.stars_gained?"+"+esc(r.stars_gained)+" stars":"";
+    li.innerHTML='<span class="rank">'+(i+1)+'</span><div><a href="'+esc(r.url)+'" target="_blank" rel="noopener">'+esc(r.name)+'</a>'+
+      (r.description?'<p class="desc">'+esc(r.description)+'</p>':'')+
+      (r.language?'<div class="meta">'+esc(r.language)+'</div>':'')+'</div>'+
+      '<div class="stars"><b>'+gained+'</b>'+esc(r.stars_total)+' total</div>';
+    list.appendChild(li);
+  });
+}
+var saved="dark";try{saved=localStorage.getItem("theme")||"dark"}catch(e){}
+setTheme(saved);
+fetch("data.json?"+Date.now()).then(function(r){return r.json()}).then(function(d){
+  data=d;document.getElementById("updated").textContent="Last updated: "+new Date(d.updated).toLocaleString();render();
+}).catch(function(){document.getElementById("updated").textContent="Could not load data.json";});
+</script>
+</body>
+</html>
