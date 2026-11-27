@@ -1,81 +1,126 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="noir">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>GitHub Top 10</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root[data-theme="dark"]{--bg:#0d1117;--card:#161b22;--text:#e6edf3;--muted:#8b949e;--accent:#58a6ff;--line:#30363d;--font:system-ui,sans-serif}
-:root[data-theme="light"]{--bg:#f6f8fa;--card:#fff;--text:#1f2328;--muted:#59636e;--accent:#0969da;--line:#d1d9e0;--font:system-ui,sans-serif}
-:root[data-theme="terminal"]{--bg:#000;--card:#0a0f0a;--text:#33ff66;--muted:#1fa347;--accent:#ffd400;--line:#145c2a;--font:ui-monospace,Menlo,Consolas,monospace}
+:root{--head:"Bebas Neue",Impact,sans-serif;--font:"Inter",system-ui,sans-serif}
+[data-theme=noir]{--bg:#07070a;--a:#ffb454;--b:#ff6a3d;--text:#f3ede4;--muted:#9b9488;--glass:rgba(255,255,255,.04);--line:rgba(255,255,255,.09);--g1:rgba(255,160,60,.2);--g2:rgba(255,90,40,.13)}
+[data-theme=neon]{--bg:#06031a;--a:#00e5ff;--b:#ff2bd6;--text:#eaf6ff;--muted:#8a86b8;--glass:rgba(120,90,255,.07);--line:rgba(130,110,255,.24);--g1:rgba(0,229,255,.2);--g2:rgba(255,43,214,.17)}
+[data-theme=aurora]{--bg:#030b0d;--a:#5cffc4;--b:#9b7bff;--text:#e9fff7;--muted:#7fa59b;--glass:rgba(92,255,196,.05);--line:rgba(92,255,196,.17);--g1:rgba(92,255,196,.17);--g2:rgba(155,123,255,.2)}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font);padding:16px}
-main{max-width:860px;margin:0 auto}
-header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px}
-h1{font-size:22px;margin:0}
-.bar{display:flex;gap:6px;flex-wrap:wrap}
-button{background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:6px 12px;font:inherit;cursor:pointer}
-button.on{border-color:var(--accent);color:var(--accent)}
-#updated{color:var(--muted);font-size:13px;margin:0 0 12px}
-ol{list-style:none;margin:0;padding:0}
-li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:8px;display:grid;grid-template-columns:32px 1fr auto;gap:10px;align-items:start}
-.rank{color:var(--muted);font-weight:700}
-a{color:var(--accent);text-decoration:none;font-weight:600;word-break:break-word}
-a:hover{text-decoration:underline}
-.desc{color:var(--muted);font-size:14px;margin:4px 0 0}
-.meta{color:var(--muted);font-size:12px;margin-top:6px}
-.stars{text-align:right;font-size:13px;white-space:nowrap}
-.stars b{display:block;color:var(--accent)}
+body{margin:0;min-height:100vh;background:var(--bg);color:var(--text);font-family:var(--font);overflow-x:hidden;transition:background .6s}
+.bg{position:fixed;inset:0;z-index:-2;background:radial-gradient(60vmax 60vmax at 12% 8%,var(--g1),transparent 60%),radial-gradient(55vmax 55vmax at 88% 92%,var(--g2),transparent 60%);animation:drift 18s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate3d(-3%,2%,0) scale(1.1)}}
+.spot{position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(520px circle at var(--mx,50%) var(--my,25%),var(--g1),transparent 65%)}
+.grain{position:fixed;inset:-50%;z-index:5;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:grain 1s steps(6) infinite}
+@keyframes grain{25%{transform:translate(-3%,2%)}50%{transform:translate(2%,-3%)}75%{transform:translate(-2%,-1%)}100%{transform:translate(3%,3%)}}
+.vig{position:fixed;inset:0;z-index:4;pointer-events:none;background:radial-gradient(ellipse at center,transparent 55%,rgba(0,0,0,.7))}
+.hero{text-align:center;padding:9vh 16px 2vh}
+.eyebrow{display:inline-flex;gap:10px;align-items:center;letter-spacing:.32em;font-size:11px;text-transform:uppercase;color:var(--muted);animation:rise .9s backwards}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--a);box-shadow:0 0 14px var(--a);animation:pulse 1.6s infinite}
+@keyframes pulse{50%{opacity:.35}}
+h1{font-family:var(--head);font-weight:400;font-size:clamp(64px,14vw,168px);line-height:.9;margin:16px 0 8px;letter-spacing:.04em;background:linear-gradient(100deg,var(--text) 15%,var(--a) 55%,var(--b) 90%);background-size:220% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:rise 1s .1s backwards,shine 9s ease-in-out infinite alternate}
+@keyframes shine{to{background-position:100% center}}
+.tag{color:var(--muted);font-size:15px;margin:0;animation:rise 1s .25s backwards}
+.controls{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin:28px auto 22px;padding:0 16px;animation:rise 1s .4s backwards}
+.seg{display:flex;gap:4px;padding:4px;border:1px solid var(--line);border-radius:999px;background:var(--glass);backdrop-filter:blur(14px)}
+button{background:none;color:var(--muted);border:0;border-radius:999px;padding:8px 16px;font:500 13px var(--font);cursor:pointer;transition:.25s}
+button:hover{color:var(--text)}
+button.on{background:linear-gradient(100deg,var(--a),var(--b));color:#000;box-shadow:0 0 22px var(--g1)}
+ol{list-style:none;margin:0 auto;padding:0 16px 90px;max-width:980px;display:grid;gap:12px}
+li{position:relative;display:grid;grid-template-columns:88px 1fr auto;gap:16px;align-items:center;padding:18px 24px;border:1px solid var(--line);border-radius:20px;background:var(--glass);backdrop-filter:blur(14px);overflow:hidden;animation:rise .8s cubic-bezier(.2,.7,.2,1) backwards;animation-delay:calc(var(--i)*80ms + .5s);transition:transform .3s,border-color .3s}
+li::before{content:"";position:absolute;inset:0;background:radial-gradient(300px circle at var(--cx,50%) var(--cy,50%),var(--g1),transparent 70%);opacity:0;transition:opacity .3s;pointer-events:none}
+li:hover{transform:translateY(-3px);border-color:var(--a)}
+li:hover::before{opacity:1}
+@keyframes rise{from{opacity:0;transform:translateY(26px)}}
+.rank{font-family:var(--head);font-size:76px;line-height:1;text-align:center;color:transparent;-webkit-text-stroke:1.5px var(--a)}
+li:first-child .rank{background:linear-gradient(160deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;-webkit-text-stroke:0}
+li:first-child{border-color:var(--a);box-shadow:0 0 40px var(--g1)}
+a{color:var(--text);text-decoration:none;font-weight:600;font-size:18px;word-break:break-word}
+a .own{color:var(--muted);font-weight:400}
+a:hover{color:var(--a)}
+.desc{color:var(--muted);font-size:14px;line-height:1.5;margin:6px 0 0}
+.chip{display:inline-block;margin-top:10px;padding:3px 10px;border:1px solid var(--line);border-radius:999px;font-size:11px;letter-spacing:.06em;color:var(--muted)}
+.stars{text-align:right;white-space:nowrap}
+.big{font-family:var(--head);font-size:38px;line-height:1;color:var(--a);text-shadow:0 0 24px var(--g1)}
+.lbl{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:2px}
+.tot{font-size:12px;color:var(--muted);margin-top:8px}
+.empty{padding:40px;text-align:center;color:var(--muted)}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:0 16px 40px}
+@media(max-width:640px){li{grid-template-columns:52px 1fr;padding:16px}.rank{font-size:46px}.stars{grid-column:2;text-align:left}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-<main>
-<header>
+<div class="bg"></div><div class="spot"></div><div class="grain"></div><div class="vig"></div>
+<section class="hero">
+  <div class="eyebrow"><span class="dot"></span><span id="updated">Loading</span></div>
   <h1>GitHub Top 10</h1>
-  <div class="bar" id="themes"></div>
-</header>
-<div class="bar" id="tabs" style="margin-bottom:12px"></div>
-<p id="updated">Loading...</p>
+  <p class="tag">The repositories everyone is watching, refreshed every day.</p>
+</section>
+<div class="controls"><div class="seg" id="tabs"></div><div class="seg" id="themes"></div></div>
 <ol id="list"></ol>
-</main>
+<footer>Data from GitHub Trending and GitHub Search. Updated daily at 05:15 UTC.</footer>
 <script>
-var PERIODS=[["day","Today"],["week","This week"],["month","This month"],["year","This year"]];
-var THEMES=[["dark","Dark"],["light","Light"],["terminal","Terminal"]];
+var PERIODS=[["day","Today","today"],["week","This week","this week"],["month","This month","this month"],["year","This year",""]];
+var THEMES=[["noir","Noir"],["neon","Neon"],["aurora","Aurora"]];
+var reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
 var data=null,period="day";
 function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
-function buttons(id,items,current,onPick){
+function seg(id,items,cur,pick){
   var box=document.getElementById(id);box.innerHTML="";
-  items.forEach(function(it){
-    var b=document.createElement("button");b.textContent=it[1];
-    if(it[0]===current)b.className="on";
-    b.onclick=function(){onPick(it[0])};box.appendChild(b);
-  });
+  items.forEach(function(it){var b=document.createElement("button");b.textContent=it[1];
+    if(it[0]===cur)b.className="on";b.onclick=function(){pick(it[0])};box.appendChild(b)});
 }
 function setTheme(t){
   document.documentElement.setAttribute("data-theme",t);
   try{localStorage.setItem("theme",t)}catch(e){}
-  buttons("themes",THEMES,t,setTheme);
+  seg("themes",THEMES,t,setTheme);
+}
+function countUp(el,to,delay){
+  var n=parseInt(String(to).replace(/,/g,""),10);
+  if(!n||reduce)return;
+  el.textContent="+0";
+  setTimeout(function(){var t0=performance.now();
+    (function f(t){var p=Math.min((t-t0)/1000,1),e=1-Math.pow(1-p,3);
+      el.textContent="+"+Math.round(n*e).toLocaleString("en-US");if(p<1)requestAnimationFrame(f)})(t0);
+  },delay);
 }
 function render(){
-  buttons("tabs",PERIODS,period,function(p){period=p;render()});
+  seg("tabs",PERIODS,period,function(p){period=p;render()});
   var list=document.getElementById("list");list.innerHTML="";
   var rows=(data&&data[period])||[];
-  if(!rows.length){list.innerHTML='<li><span></span><span>No data for this period yet.</span><span></span></li>';return}
+  if(!rows.length){list.innerHTML='<li class="empty" style="display:block">No data for this period yet.</li>';return}
+  var label=PERIODS.filter(function(p){return p[0]===period})[0][2];
   rows.forEach(function(r,i){
-    var li=document.createElement("li");
-    var gained=r.stars_gained?"+"+esc(r.stars_gained)+" stars":"";
-    li.innerHTML='<span class="rank">'+(i+1)+'</span><div><a href="'+esc(r.url)+'" target="_blank" rel="noopener">'+esc(r.name)+'</a>'+
+    var li=document.createElement("li");li.style.setProperty("--i",i);
+    var parts=String(r.name).split("/");
+    var main=r.stars_gained?"+"+r.stars_gained:r.stars_total;
+    var sub=r.stars_gained?"stars "+label:"stars total";
+    li.innerHTML='<div class="rank">'+(i+1)+'</div><div><a href="'+esc(r.url)+'" target="_blank" rel="noopener"><span class="own">'+esc(parts[0])+' / </span>'+esc(parts[1]||"")+'</a>'+
       (r.description?'<p class="desc">'+esc(r.description)+'</p>':'')+
-      (r.language?'<div class="meta">'+esc(r.language)+'</div>':'')+'</div>'+
-      '<div class="stars"><b>'+gained+'</b>'+esc(r.stars_total)+' total</div>';
+      (r.language?'<span class="chip">'+esc(r.language)+'</span>':'')+'</div>'+
+      '<div class="stars"><div class="big">'+esc(main)+'</div><div class="lbl">'+sub+'</div>'+
+      (r.stars_gained?'<div class="tot">'+esc(r.stars_total)+' total</div>':'')+'</div>';
     list.appendChild(li);
+    if(r.stars_gained)countUp(li.querySelector(".big"),r.stars_gained,500+i*80);
   });
 }
-var saved="dark";try{saved=localStorage.getItem("theme")||"dark"}catch(e){}
+addEventListener("pointermove",function(e){var s=document.documentElement.style;s.setProperty("--mx",e.clientX+"px");s.setProperty("--my",e.clientY+"px")});
+document.getElementById("list").addEventListener("pointermove",function(e){
+  var li=e.target.closest("li");if(!li)return;var r=li.getBoundingClientRect();
+  li.style.setProperty("--cx",(e.clientX-r.left)+"px");li.style.setProperty("--cy",(e.clientY-r.top)+"px")});
+var saved="noir";try{saved=localStorage.getItem("theme")||"noir"}catch(e){}
+if(["noir","neon","aurora"].indexOf(saved)<0)saved="noir";
 setTheme(saved);
 fetch("data.json?"+Date.now()).then(function(r){return r.json()}).then(function(d){
-  data=d;document.getElementById("updated").textContent="Last updated: "+new Date(d.updated).toLocaleString();render();
-}).catch(function(){document.getElementById("updated").textContent="Could not load data.json";});
+  data=d;document.getElementById("updated").textContent="Live · updated "+new Date(d.updated).toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"});render();
+}).catch(function(){document.getElementById("updated").textContent="Could not load data";});
 </script>
 </body>
 </html>
