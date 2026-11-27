@@ -30,6 +30,19 @@ def clean(text):
     return html.unescape(re.sub(r"<[^>]+>", "", text)).strip()
 
 
+def get_description(block):
+    """The real description is the <p> with class col-9; GitHub's markup can
+    nest it inside another <p> that also holds the Star/Sponsor buttons."""
+    m = re.search(r'<p[^>]*col-9[^>]*>(.*?)</p>', block, re.S)
+    if m:
+        return " ".join(clean(m.group(1)).split())
+    m = re.search(r"<p[^>]*>(.*?)</p>", block, re.S)
+    if not m:
+        return ""
+    lines = [l.strip() for l in clean(m.group(1)).splitlines() if l.strip()]
+    return lines[-1] if lines else ""
+
+
 def scrape_trending(since):
     page = get(f"https://github.com/trending?since={since}")
     repos = []
@@ -37,14 +50,13 @@ def scrape_trending(since):
         name = re.search(r'<h2[^>]*>\s*<a[^>]*href="/([^"]+)"', block, re.S)
         if not name:
             continue
-        desc = re.search(r"<p[^>]*>(.*?)</p>", block, re.S)
         lang = re.search(r'itemprop="programmingLanguage">(.*?)</span>', block, re.S)
         gained = re.search(r"([\d,]+)\s+stars\s+(?:today|this week|this month)", block)
         total = re.search(r'href="/[^"]+/stargazers"[^>]*>(.*?)</a>', block, re.S)
         repos.append({
             "name": name.group(1).strip(),
             "url": f"https://github.com/{name.group(1).strip()}",
-            "description": clean(desc.group(1)) if desc else "",
+            "description": get_description(block),
             "language": clean(lang.group(1)) if lang else "",
             "stars_gained": gained.group(1) if gained else "",
             "stars_total": clean(total.group(1)) if total else "",
