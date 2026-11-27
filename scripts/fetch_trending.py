@@ -1,19 +1,23 @@
 #!/usr/bin/env python3
 """Fetch GitHub top 10 repos for day / week / month / year and write docs/data.json.
 
-- day, week, month: scraped from https://github.com/trending (no official API exists)
+Safer version: retries on errors, and if a list cannot be fetched (or looks
+broken) the previous list is kept instead of being replaced by an empty one.
+- day, week, month: scraped from https://github.com/trending (no official API)
 - year: GitHub Search API, most-starred repos created in the last 365 days
-Standard library only, so the GitHub Action needs no pip install.
 """
 import html
 import json
 import os
 import re
+import sys
+import time
 import urllib.request
 from datetime import datetime, timedelta, timezone
 
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 HEADERS = {"User-Agent": "github-top10-dashboard"}
+MIN_OK = 5  # fewer repos than this means the page layout probably changed
 
 
 def get(url, extra=None):
@@ -68,19 +72,51 @@ def search_year():
     } for i in items]
 
 
-def main():
-    data = {"updated": datetime.now(timezone.utc).isoformat(timespec="seconds")}
-    for key, since in (("day", "daily"), ("week", "weekly"), ("month", "monthly")):
+def with_retry(fn, tries=3):
+    last = None
+    for n in range(tries):
         try:
-            data[key] = scrape_trending(since)
-        except Exception as e:  # keep going, one failure should not kill the run
-            print(f"{key} failed: {e}")
-            data[key] = []
+            result = fn()
+            if len(result) >= MIN_OK:
+                return result
+            last = ValueError(f"only {len(result)} repos found")
+        except Exception as e:
+            last = e
+        if n < tries - 1:
+            time.sleep(5 * (n + 1))
+    raise last
+
+
+def load_old():
     try:
-        data["year"] = search_year()
-    except Exception as e:
-        print(f"year failed: {e}")
-        data["year"] = []
+        with open("docs/data.json", encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:
+        return {}
+
+
+def main():
+    old = load_old()
+    data = {"updated": datetime.now(timezone.utc).isoformat(timespec="seconds"), "stale": []}
+    jobs = (
+        ("day", lambda: scrape_trending("daily")),
+        ("week", lambda: scrape_trending("weekly")),
+        ("month", lambda: scrape_trending("monthly")),
+        ("year", search_year),
+    )
+    fresh = 0
+    for key, fn in jobs:
+        try:
+            data[key] = with_retry(fn)
+            fresh += 1
+        except Exception as e:
+            print(f"::warning::{key} failed ({e}), keeping the previous list")
+            data[key] = old.get(key, [])
+            data["stale"].append(key)
+
+    if fresh == 0:
+        print("::error::Nothing could be fetched. data.json was not changed.")
+        sys.exit(1)
 
     os.makedirs("docs", exist_ok=True)
     with open("docs/data.json", "w", encoding="utf-8") as f:
