@@ -2,11 +2,12 @@ name: Update top 10
 
 on:
   schedule:
-    - cron: "15 5 * * *"   # every day at 05:15 UTC
-  workflow_dispatch:        # lets you run it manually from the Actions tab
+    - cron: "15 */6 * * *"   # every 6 hours
+  workflow_dispatch:          # lets you run it manually from the Actions tab
 
 permissions:
   contents: write
+  issues: write
 
 jobs:
   update:
@@ -21,10 +22,14 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/fetch_trending.py
       - name: Refresh Finder categories
-        continue-on-error: true   # a category problem must not block the trending update
+        continue-on-error: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/fetch_categories.py
+      - name: Save daily snapshot
+        run: |
+          mkdir -p docs/history
+          cp docs/data.json "docs/history/$(date -u +%F).json"
       - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"
@@ -32,3 +37,10 @@ jobs:
           git add -A docs
           git diff --staged --quiet || git commit -m "Update data"
           git push
+      - name: Alert on failure
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          n=$(gh issue list --state open --search "Update failed in:title" --json number --jq length)
+          [ "$n" = "0" ] && gh issue create --title "Update failed" --body "Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" || true
