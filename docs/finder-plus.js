@@ -39,14 +39,23 @@
   async function gem(text) {
     var key = ls("gkey");
     if (!key) throw new Error("Click Key and paste your Gemini API key first.");
-    var r = await oldFetch("https://generativelanguage.googleapis.com/v1beta/models/" + (ls("gmodel") || "gemini-flash-latest") + ":generateContent", {
-      method: "POST",
-      headers: { "Content-Type": "application/json", "x-goog-api-key": key },
-      body: JSON.stringify({ contents: [{ parts: [{ text: text }] }], generationConfig: { responseMimeType: "application/json", temperature: 0.2 } })
-    });
-    if (!r.ok) throw new Error("Gemini answered " + r.status + (r.status === 404 ? " (model not found, set another model with the Key button)" : r.status === 429 ? " (free limit reached, try later)" : ""));
-    var j = await r.json();
-    return JSON.parse(j.candidates[0].content.parts[0].text);
+    var models = [ls("gmodel") || "gemini-flash-latest", "gemini-flash-lite-latest"], last = 0;
+    for (var a = 0; a < 5; a++) {
+      var r = await oldFetch("https://generativelanguage.googleapis.com/v1beta/models/" + models[a % 2] + ":generateContent", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "x-goog-api-key": key },
+        body: JSON.stringify({ contents: [{ parts: [{ text: text }] }], generationConfig: { responseMimeType: "application/json", temperature: 0.2 } })
+      });
+      if (r.ok) {
+        var j = await r.json();
+        return JSON.parse(j.candidates[0].content.parts[0].text);
+      }
+      last = r.status;
+      if ([404, 429, 500, 503].indexOf(r.status) < 0) break;
+      note("Gemini is busy (" + r.status + "), retrying " + (a + 1) + "/5...");
+      await new Promise(function (res) { setTimeout(res, 2500 * (a + 1)); });
+    }
+    throw new Error("Gemini answered " + last + (last === 503 || last === 429 ? ": the free service is busy or limited. Try again in a minute, or use the normal Search." : ". Check your key and model name (Key button)."));
   }
   function card(r, i, why) {
     var li = document.createElement("li");
