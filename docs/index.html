@@ -122,5 +122,6 @@ fetch("data.json?"+Date.now()).then(function(r){return r.json()}).then(function(
   data=d;document.getElementById("updated").textContent="Live · updated "+new Date(d.updated).toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"});render();
 }).catch(function(){document.getElementById("updated").textContent="Could not load data";});
 </script>
+<script src="finder.js"></script>
 </body>
 </html>
