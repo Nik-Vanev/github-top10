@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T12:56:57+00:00",
+  "updated": "2026-12-17T22:00:24+00:00",
   "stale": [],
   "day": [
     {
@@ -8,7 +8,7 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "stars_gained": "1,238",
-      "stars_total": "10,744"
+      "stars_total": "11,145"
     },
     {
       "name": "mattpocock/skills",
@@ -16,7 +16,7 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "stars_gained": "1,341",
-      "stars_total": "350,319"
+      "stars_total": "350,759"
     },
     {
       "name": "shanraisshan/claude-code-best-practice",
@@ -24,7 +24,7 @@
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
       "stars_gained": "1,270",
-      "stars_total": "71,979"
+      "stars_total": "72,409"
     },
     {
       "name": "google-gemini/gemini-skills",
@@ -32,7 +32,7 @@
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
       "stars_gained": "242",
-      "stars_total": "5,670"
+      "stars_total": "5,900"
     },
     {
       "name": "danieldaeschle/rusty-teams",
@@ -40,7 +40,7 @@
       "description": "A fast, native Microsoft Teams chat client.",
       "language": "Rust",
       "stars_gained": "669",
-      "stars_total": "2,903"
+      "stars_total": "3,032"
     },
     {
       "name": "gofiber/fiber",
@@ -48,15 +48,15 @@
       "description": "⚡️ Express inspired web framework written in Go",
       "language": "Go",
       "stars_gained": "388",
-      "stars_total": "40,854"
+      "stars_total": "40,942"
     },
     {
       "name": "commaai/openpilot",
       "url": "https://github.com/commaai/openpilot",
       "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "language": "Python",
-      "stars_gained": "359",
-      "stars_total": "64,957"
+      "stars_gained": "264",
+      "stars_total": "65,254"
     },
     {
       "name": "aquasecurity/trivy",
@@ -64,15 +64,15 @@
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "language": "Go",
       "stars_gained": "366",
-      "stars_total": "40,678"
+      "stars_total": "40,786"
     },
     {
       "name": "Zaneris/passenger",
       "url": "https://github.com/Zaneris/passenger",
-      "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+      "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
       "language": "C#",
       "stars_gained": "388",
-      "stars_total": "2,054"
+      "stars_total": "2,143"
     },
     {
       "name": "BitterSecurity/Decepticon",
@@ -80,7 +80,7 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "stars_gained": "1,432",
-      "stars_total": "18,621"
+      "stars_total": "19,073"
     }
   ],
   "week": [
@@ -90,7 +90,7 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "stars_gained": "7,756",
-      "stars_total": "18,623"
+      "stars_total": "19,071"
     },
     {
       "name": "twobirdsfly/Hentai-Park",
@@ -98,7 +98,7 @@
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
       "stars_gained": "12,710",
-      "stars_total": "19,072"
+      "stars_total": "19,217"
     },
     {
       "name": "mksglu/context-mode",
@@ -106,7 +106,7 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "stars_gained": "6,499",
-      "stars_total": "41,981"
+      "stars_total": "42,109"
     },
     {
       "name": "langbot-app/LangBot",
@@ -114,7 +114,7 @@
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
       "stars_gained": "5,035",
-      "stars_total": "25,480"
+      "stars_total": "25,571"
     },
     {
       "name": "magnitudedev/magnitude",
@@ -122,7 +122,7 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "stars_gained": "6,972",
-      "stars_total": "21,516"
+      "stars_total": "21,720"
     },
     {
       "name": "koala73/worldmonitor",
@@ -130,7 +130,7 @@
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "language": "TypeScript",
       "stars_gained": "3,507",
-      "stars_total": "95,331"
+      "stars_total": "95,396"
     },
     {
       "name": "openai/plugins",
@@ -138,7 +138,7 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "stars_gained": "907",
-      "stars_total": "10,745"
+      "stars_total": "11,144"
     },
     {
       "name": "MiniMax-AI/minimax-code",
@@ -146,7 +146,7 @@
       "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
       "language": "TypeScript",
       "stars_gained": "1,071",
-      "stars_total": "3,737"
+      "stars_total": "3,757"
     },
     {
       "name": "KKKKhazix/khazix-skills",
@@ -154,7 +154,7 @@
       "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
       "language": "Python",
       "stars_gained": "1,082",
-      "stars_total": "24,073"
+      "stars_total": "24,096"
     },
     {
       "name": "shanraisshan/claude-code-best-practice",
@@ -162,7 +162,7 @@
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
       "stars_gained": "1,319",
-      "stars_total": "71,979"
+      "stars_total": "72,409"
     }
   ],
   "month": [
@@ -172,7 +172,7 @@
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
       "stars_gained": "39,545",
-      "stars_total": "44,610"
+      "stars_total": "45,026"
     },
     {
       "name": "elementalsouls/Claude-BugHunter",
@@ -180,7 +180,7 @@
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
       "stars_gained": "32,234",
-      "stars_total": "39,116"
+      "stars_total": "39,198"
     },
     {
       "name": "mvanhorn/last30days-skill",
@@ -188,7 +188,7 @@
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
       "stars_gained": "17,534",
-      "stars_total": "85,257"
+      "stars_total": "85,353"
     },
     {
       "name": "HKUDS/CLI-Anything",
@@ -196,7 +196,7 @@
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
       "stars_gained": "15,566",
-      "stars_total": "74,292"
+      "stars_total": "74,375"
     },
     {
       "name": "google-labs-code/stitch-skills",
@@ -204,7 +204,7 @@
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
       "stars_gained": "8,828",
-      "stars_total": "18,319"
+      "stars_total": "18,341"
     },
     {
       "name": "pingdotgg/t3code",
@@ -212,7 +212,7 @@
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
       "stars_gained": "41,063",
-      "stars_total": "103,490"
+      "stars_total": "103,914"
     },
     {
       "name": "cursor/plugins",
@@ -220,7 +220,7 @@
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "stars_gained": "9,125",
-      "stars_total": "25,847"
+      "stars_total": "25,946"
     },
     {
       "name": "p-e-w/heretic",
@@ -228,7 +228,7 @@
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
       "stars_gained": "6,845",
-      "stars_total": "47,463"
+      "stars_total": "47,510"
     },
     {
       "name": "stablyai/orca",
@@ -236,7 +236,7 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "stars_gained": "62,548",
-      "stars_total": "190,908"
+      "stars_total": "191,718"
     },
     {
       "name": "openai/plugins",
@@ -244,7 +244,7 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "stars_gained": "1,737",
-      "stars_total": "10,745"
+      "stars_total": "11,145"
     }
   ],
   "year": [
@@ -254,7 +254,7 @@
       "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
       "language": "TypeScript",
       "stars_gained": "",
-      "stars_total": "502,430"
+      "stars_total": "502,855"
     },
     {
       "name": "mattpocock/skills",
@@ -262,7 +262,7 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "stars_gained": "",
-      "stars_total": "350,320"
+      "stars_total": "350,759"
     },
     {
       "name": "affaan-m/ECC",
@@ -270,7 +270,7 @@
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "language": "JavaScript",
       "stars_gained": "",
-      "stars_total": "324,153"
+      "stars_total": "324,334"
     },
     {
       "name": "deepseek-ai/deepseek-harness",
@@ -278,7 +278,7 @@
       "description": "DeepSeek Harness: Everything is a Plugin.",
       "language": "TypeScript",
       "stars_gained": "",
-      "stars_total": "296,472"
+      "stars_total": "296,670"
     },
     {
       "name": "multica-ai/andrej-karpathy-skills",
@@ -286,7 +286,7 @@
       "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
       "language": "",
       "stars_gained": "",
-      "stars_total": "241,662"
+      "stars_total": "241,736"
     },
     {
       "name": "DietrichGebert/ponytail",
@@ -294,7 +294,7 @@
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
       "stars_gained": "",
-      "stars_total": "215,105"
+      "stars_total": "215,358"
     },
     {
       "name": "ultraworkers/claw-code",
@@ -302,7 +302,7 @@
       "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
       "language": "Rust",
       "stars_gained": "",
-      "stars_total": "194,386"
+      "stars_total": "194,368"
     },
     {
       "name": "stablyai/orca",
@@ -310,7 +310,7 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "stars_gained": "",
-      "stars_total": "190,908"
+      "stars_total": "191,718"
     },
     {
       "name": "Graphify-Labs/graphify",
@@ -318,7 +318,7 @@
       "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
       "language": "Python",
       "stars_gained": "",
-      "stars_total": "161,972"
+      "stars_total": "162,130"
     },
     {
       "name": "garrytan/gstack",
@@ -326,7 +326,7 @@
       "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
       "language": "TypeScript",
       "stars_gained": "",
-      "stars_total": "144,549"
+      "stars_total": "144,646"
     }
   ]
 }
