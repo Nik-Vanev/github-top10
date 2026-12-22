@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T13:55:29+00:00",
+  "updated": "2026-12-22T23:00:34+00:00",
   "stale": [],
   "day": [
     {
@@ -8,7 +8,7 @@
       "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
       "language": "Python",
       "stars_gained": "2,494",
-      "stars_total": "7,466"
+      "stars_total": "8,581"
     },
     {
       "name": "google/GNM",
@@ -16,7 +16,7 @@
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "language": "Python",
       "stars_gained": "2,300",
-      "stars_total": "7,780"
+      "stars_total": "8,159"
     },
     {
       "name": "deepseek-ai/3FS",
@@ -24,7 +24,7 @@
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "language": "C++",
       "stars_gained": "568",
-      "stars_total": "11,949"
+      "stars_total": "12,105"
     },
     {
       "name": "kalil0321/reverse-api-engineer",
@@ -32,7 +32,7 @@
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
       "stars_gained": "457",
-      "stars_total": "7,091"
+      "stars_total": "7,714"
     },
     {
       "name": "google/skills",
@@ -40,15 +40,7 @@
       "description": "Agent Skills for Google products and technologies",
       "language": "Python",
       "stars_gained": "109",
-      "stars_total": "26,553"
-    },
-    {
-      "name": "sickn33/agentic-awesome-skills",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "description": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "language": "Python",
-      "stars_gained": "826",
-      "stars_total": "54,036"
+      "stars_total": "26,700"
     },
     {
       "name": "HKUDS/Vibe-Trading",
@@ -56,7 +48,7 @@
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
       "stars_gained": "829",
-      "stars_total": "42,166"
+      "stars_total": "42,372"
     },
     {
       "name": "NVIDIA/garak",
@@ -64,7 +56,7 @@
       "description": "the LLM vulnerability scanner",
       "language": "Python",
       "stars_gained": "1,024",
-      "stars_total": "12,303"
+      "stars_total": "12,497"
     },
     {
       "name": "google-research/harness2",
@@ -72,7 +64,7 @@
       "description": "",
       "language": "Python",
       "stars_gained": "516",
-      "stars_total": "32,036"
+      "stars_total": "32,365"
     },
     {
       "name": "alibaba/open-code-review",
@@ -80,7 +72,15 @@
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
       "stars_gained": "55",
-      "stars_total": "59,839"
+      "stars_total": "59,966"
+    },
+    {
+      "name": "openhackai/OpenHack",
+      "url": "https://github.com/openhackai/OpenHack",
+      "description": "The #1 Open Source Pentest Harness",
+      "language": "TypeScript",
+      "stars_gained": "1,088",
+      "stars_total": "4,924"
     }
   ],
   "week": [
@@ -90,7 +90,7 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
       "stars_gained": "6,203",
-      "stars_total": "9,935"
+      "stars_total": "10,370"
     },
     {
       "name": "openai/plugins",
@@ -98,7 +98,7 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "stars_gained": "3,891",
-      "stars_total": "12,737"
+      "stars_total": "12,784"
     },
     {
       "name": "shanraisshan/claude-code-best-practice",
@@ -106,7 +106,7 @@
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
       "stars_gained": "4,857",
-      "stars_total": "75,019"
+      "stars_total": "75,170"
     },
     {
       "name": "BitterSecurity/Decepticon",
@@ -114,7 +114,7 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "stars_gained": "8,514",
-      "stars_total": "22,313"
+      "stars_total": "22,601"
     },
     {
       "name": "deepseek-ai/3FS",
@@ -122,7 +122,7 @@
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "language": "C++",
       "stars_gained": "830",
-      "stars_total": "11,949"
+      "stars_total": "12,105"
     },
     {
       "name": "danieldaeschle/rusty-teams",
@@ -130,7 +130,7 @@
       "description": "A fast, native Microsoft Teams chat client.",
       "language": "Rust",
       "stars_gained": "2,750",
-      "stars_total": "3,709"
+      "stars_total": "3,765"
     },
     {
       "name": "Ray-lea/Argus",
@@ -138,7 +138,7 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "stars_gained": "11,237",
-      "stars_total": "32,357"
+      "stars_total": "32,813"
     },
     {
       "name": "google-gemini/gemini-skills",
@@ -146,7 +146,7 @@
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
       "stars_gained": "2,247",
-      "stars_total": "7,700"
+      "stars_total": "7,753"
     },
     {
       "name": "twobirdsfly/Hentai-Park",
@@ -154,7 +154,7 @@
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
       "stars_gained": "9,060",
-      "stars_total": "24,214"
+      "stars_total": "24,352"
     },
     {
       "name": "fastrepl/anarlog",
@@ -162,7 +162,7 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "stars_gained": "2,079",
-      "stars_total": "12,967"
+      "stars_total": "13,224"
     }
   ],
   "month": [
@@ -172,7 +172,7 @@
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
       "stars_gained": "34,294",
-      "stars_total": "49,396"
+      "stars_total": "49,775"
     },
     {
       "name": "openai/plugins",
@@ -180,7 +180,7 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "stars_gained": "4,655",
-      "stars_total": "12,737"
+      "stars_total": "12,784"
     },
     {
       "name": "elementalsouls/Claude-BugHunter",
@@ -188,7 +188,7 @@
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
       "stars_gained": "25,257",
-      "stars_total": "40,303"
+      "stars_total": "40,386"
     },
     {
       "name": "p-e-w/heretic",
@@ -196,7 +196,7 @@
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
       "stars_gained": "7,051",
-      "stars_total": "49,580"
+      "stars_total": "49,623"
     },
     {
       "name": "stablyai/orca",
@@ -204,7 +204,7 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "stars_gained": "70,792",
-      "stars_total": "204,095"
+      "stars_total": "204,798"
     },
     {
       "name": "mvanhorn/last30days-skill",
@@ -212,7 +212,7 @@
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
       "stars_gained": "15,040",
-      "stars_total": "86,663"
+      "stars_total": "86,799"
     },
     {
       "name": "VoltAgent/awesome-design-md",
@@ -220,7 +220,7 @@
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": "",
       "stars_gained": "15,657",
-      "stars_total": "144,125"
+      "stars_total": "144,380"
     },
     {
       "name": "pingdotgg/t3code",
@@ -228,7 +228,7 @@
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
       "stars_gained": "39,454",
-      "stars_total": "108,365"
+      "stars_total": "108,773"
     },
     {
       "name": "mksglu/context-mode",
@@ -236,7 +236,7 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "stars_gained": "9,475",
-      "stars_total": "43,847"
+      "stars_total": "43,920"
     },
     {
       "name": "cursor/plugins",
@@ -244,7 +244,7 @@
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "stars_gained": "9,011",
-      "stars_total": "27,090"
+      "stars_total": "27,161"
     }
   ],
   "year": [
@@ -254,7 +254,7 @@
       "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
       "language": "TypeScript",
       "stars_gained": "",
-      "stars_total": "507,481"
+      "stars_total": "507,846"
     },
     {
       "name": "mattpocock/skills",
@@ -262,7 +262,7 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "stars_gained": "",
-      "stars_total": "355,157"
+      "stars_total": "355,418"
     },
     {
       "name": "affaan-m/ECC",
@@ -270,7 +270,7 @@
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "language": "JavaScript",
       "stars_gained": "",
-      "stars_total": "326,621"
+      "stars_total": "326,834"
     },
     {
       "name": "deepseek-ai/deepseek-harness",
@@ -278,7 +278,7 @@
       "description": "DeepSeek Harness: Everything is a Plugin.",
       "language": "TypeScript",
       "stars_gained": "",
-      "stars_total": "298,682"
+      "stars_total": "298,821"
     },
     {
       "name": "multica-ai/andrej-karpathy-skills",
@@ -286,7 +286,7 @@
       "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
       "language": "",
       "stars_gained": "",
-      "stars_total": "242,601"
+      "stars_total": "242,672"
     },
     {
       "name": "DietrichGebert/ponytail",
@@ -294,7 +294,7 @@
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
       "stars_gained": "",
-      "stars_total": "218,111"
+      "stars_total": "218,315"
     },
     {
       "name": "stablyai/orca",
@@ -302,7 +302,7 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "stars_gained": "",
-      "stars_total": "204,097"
+      "stars_total": "204,798"
     },
     {
       "name": "ultraworkers/claw-code",
@@ -310,7 +310,7 @@
       "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
       "language": "Rust",
       "stars_gained": "",
-      "stars_total": "194,187"
+      "stars_total": "194,177"
     },
     {
       "name": "Graphify-Labs/graphify",
@@ -318,7 +318,7 @@
       "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
       "language": "Python",
       "stars_gained": "",
-      "stars_total": "163,811"
+      "stars_total": "163,993"
     },
     {
       "name": "garrytan/gstack",
@@ -326,7 +326,7 @@
       "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
       "language": "TypeScript",
       "stars_gained": "",
-      "stars_total": "145,366"
+      "stars_total": "145,433"
     }
   ]
 }
