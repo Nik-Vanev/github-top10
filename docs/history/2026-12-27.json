@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T13:08:24+00:00",
+  "updated": "2026-12-27T22:12:17+00:00",
   "stale": [],
   "day": [
     {
@@ -8,7 +8,7 @@
       "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
       "stars_gained": "1,578",
-      "stars_total": "20,367"
+      "stars_total": "20,924"
     },
     {
       "name": "0x0funky/agent-sprite-forge",
@@ -16,7 +16,7 @@
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
       "stars_gained": "770",
-      "stars_total": "8,536"
+      "stars_total": "8,881"
     },
     {
       "name": "Panniantong/Agent-Reach",
@@ -24,7 +24,7 @@
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "language": "Python",
       "stars_gained": "1,925",
-      "stars_total": "125,869"
+      "stars_total": "126,538"
     },
     {
       "name": "sergebulaev/linkedin-skills",
@@ -32,7 +32,7 @@
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
       "language": "Python",
       "stars_gained": "679",
-      "stars_total": "7,612"
+      "stars_total": "7,968"
     },
     {
       "name": "google/or-tools",
@@ -40,7 +40,7 @@
       "description": "Google's Operations Research tools:",
       "language": "C++",
       "stars_gained": "645",
-      "stars_total": "15,696"
+      "stars_total": "15,908"
     },
     {
       "name": "opendatalab/MinerU",
@@ -48,7 +48,7 @@
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "language": "Python",
       "stars_gained": "962",
-      "stars_total": "86,775"
+      "stars_total": "87,090"
     },
     {
       "name": "google-gemini/demolab",
@@ -56,7 +56,7 @@
       "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
       "language": "JavaScript",
       "stars_gained": "505",
-      "stars_total": "11,048"
+      "stars_total": "11,251"
     },
     {
       "name": "openai/whisper",
@@ -64,7 +64,15 @@
       "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
       "language": "Python",
       "stars_gained": "249",
-      "stars_total": "115,932"
+      "stars_total": "116,243"
+    },
+    {
+      "name": "yushui2022/Moltskin-Browser",
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+      "language": "Python",
+      "stars_gained": "227",
+      "stars_total": "1,099"
     },
     {
       "name": "HeyPuter/everything",
@@ -72,15 +80,7 @@
       "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
       "language": "JavaScript",
       "stars_gained": "1,465",
-      "stars_total": "13,200"
-    },
-    {
-      "name": "agegr/pi-web",
-      "url": "https://github.com/agegr/pi-web",
-      "description": "Web UI for the pi coding agent",
-      "language": "TypeScript",
-      "stars_gained": "196",
-      "stars_total": "9,437"
+      "stars_total": "14,262"
     }
   ],
   "week": [
@@ -90,7 +90,7 @@
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "language": "Python",
       "stars_gained": "7,764",
-      "stars_total": "10,373"
+      "stars_total": "10,548"
     },
     {
       "name": "openhackai/OpenHack",
@@ -98,7 +98,7 @@
       "description": "The #1 Open Source Pentest Harness",
       "language": "TypeScript",
       "stars_gained": "3,738",
-      "stars_total": "6,084"
+      "stars_total": "6,198"
     },
     {
       "name": "Leonxlnx/cinetic",
@@ -106,7 +106,7 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
       "stars_gained": "8,807",
-      "stars_total": "14,056"
+      "stars_total": "14,324"
     },
     {
       "name": "Thysrael/Horizon",
@@ -114,7 +114,7 @@
       "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
       "stars_gained": "2,691",
-      "stars_total": "20,367"
+      "stars_total": "20,926"
     },
     {
       "name": "deepseek-ai/3FS",
@@ -122,7 +122,7 @@
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "language": "C++",
       "stars_gained": "2,021",
-      "stars_total": "12,929"
+      "stars_total": "12,956"
     },
     {
       "name": "kalil0321/reverse-api-engineer",
@@ -130,7 +130,7 @@
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
       "stars_gained": "6,164",
-      "stars_total": "13,544"
+      "stars_total": "13,844"
     },
     {
       "name": "fastrepl/anarlog",
@@ -138,15 +138,7 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "stars_gained": "3,827",
-      "stars_total": "14,791"
-    },
-    {
-      "name": "sickn33/agentic-awesome-skills",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "description": "3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "language": "Python",
-      "stars_gained": "3,392",
-      "stars_total": "55,330"
+      "stars_total": "14,881"
     },
     {
       "name": "HKUDS/Vibe-Trading",
@@ -154,7 +146,7 @@
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
       "stars_gained": "3,586",
-      "stars_total": "44,142"
+      "stars_total": "44,277"
     },
     {
       "name": "mlflow/mlflow",
@@ -162,7 +154,15 @@
       "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
       "language": "Python",
       "stars_gained": "1,207",
-      "stars_total": "30,583"
+      "stars_total": "30,624"
+    },
+    {
+      "name": "hacksider/Deep-Live-Cam",
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "description": "real time face swap and one-click video deepfake with only a single image",
+      "language": "Python",
+      "stars_gained": "2,782",
+      "stars_total": "102,636"
     }
   ],
   "month": [
@@ -172,7 +172,7 @@
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
       "stars_gained": "32,184",
-      "stars_total": "54,469"
+      "stars_total": "54,958"
     },
     {
       "name": "jesdga95/basalt",
@@ -180,7 +180,7 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
       "stars_gained": "8,035",
-      "stars_total": "10,359"
+      "stars_total": "10,465"
     },
     {
       "name": "langbot-app/LangBot",
@@ -188,7 +188,7 @@
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
       "stars_gained": "8,146",
-      "stars_total": "27,388"
+      "stars_total": "27,442"
     },
     {
       "name": "p-e-w/heretic",
@@ -196,7 +196,7 @@
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
       "stars_gained": "6,959",
-      "stars_total": "50,065"
+      "stars_total": "50,104"
     },
     {
       "name": "stablyai/orca",
@@ -204,7 +204,7 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "stars_gained": "76,151",
-      "stars_total": "216,262"
+      "stars_total": "216,938"
     },
     {
       "name": "openai/plugins",
@@ -212,7 +212,7 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "stars_gained": "4,980",
-      "stars_total": "13,316"
+      "stars_total": "13,345"
     },
     {
       "name": "VoltAgent/awesome-design-md",
@@ -220,7 +220,7 @@
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": "",
       "stars_gained": "17,967",
-      "stars_total": "147,051"
+      "stars_total": "147,244"
     },
     {
       "name": "google-gemini/gemini-skills",
@@ -228,7 +228,7 @@
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
       "stars_gained": "3,548",
-      "stars_total": "8,367"
+      "stars_total": "8,403"
     },
     {
       "name": "mksglu/context-mode",
@@ -236,7 +236,7 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "stars_gained": "10,371",
-      "stars_total": "44,785"
+      "stars_total": "44,850"
     },
     {
       "name": "MengTo/Skills",
@@ -244,7 +244,7 @@
       "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
       "language": "HTML",
       "stars_gained": "5,835",
-      "stars_total": "14,287"
+      "stars_total": "14,351"
     }
   ],
   "year": [
@@ -254,7 +254,7 @@
       "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
       "language": "TypeScript",
       "stars_gained": "",
-      "stars_total": "512,254"
+      "stars_total": "512,649"
     },
     {
       "name": "mattpocock/skills",
@@ -262,7 +262,7 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "stars_gained": "",
-      "stars_total": "358,335"
+      "stars_total": "358,560"
     },
     {
       "name": "affaan-m/ECC",
@@ -270,7 +270,7 @@
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "language": "JavaScript",
       "stars_gained": "",
-      "stars_total": "330,090"
+      "stars_total": "330,390"
     },
     {
       "name": "deepseek-ai/deepseek-harness",
@@ -278,7 +278,7 @@
       "description": "DeepSeek Harness: Everything is a Plugin.",
       "language": "TypeScript",
       "stars_gained": "",
-      "stars_total": "300,989"
+      "stars_total": "301,149"
     },
     {
       "name": "multica-ai/andrej-karpathy-skills",
@@ -286,7 +286,7 @@
       "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
       "language": "",
       "stars_gained": "",
-      "stars_total": "243,400"
+      "stars_total": "243,457"
     },
     {
       "name": "DietrichGebert/ponytail",
@@ -294,7 +294,7 @@
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
       "stars_gained": "",
-      "stars_total": "220,327"
+      "stars_total": "220,541"
     },
     {
       "name": "stablyai/orca",
@@ -302,7 +302,7 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "stars_gained": "",
-      "stars_total": "216,262"
+      "stars_total": "216,938"
     },
     {
       "name": "ultraworkers/claw-code",
@@ -310,7 +310,7 @@
       "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
       "language": "Rust",
       "stars_gained": "",
-      "stars_total": "194,041"
+      "stars_total": "194,033"
     },
     {
       "name": "Graphify-Labs/graphify",
@@ -318,7 +318,7 @@
       "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
       "language": "Python",
       "stars_gained": "",
-      "stars_total": "165,443"
+      "stars_total": "165,573"
     },
     {
       "name": "VoltAgent/awesome-design-md",
@@ -326,7 +326,7 @@
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": "",
       "stars_gained": "",
-      "stars_total": "147,051"
+      "stars_total": "147,244"
     }
   ]
 }
