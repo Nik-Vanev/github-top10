@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T14:30:36+00:00",
+  "updated": "2026-12-31T23:31:34+00:00",
   "stale": [],
   "day": [
     {
@@ -8,7 +8,7 @@
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
       "stars_gained": "1,251",
-      "stars_total": "15,586"
+      "stars_total": "15,909"
     },
     {
       "name": "mattpocock/skills",
@@ -16,7 +16,7 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "stars_gained": "1,482",
-      "stars_total": "363,213"
+      "stars_total": "363,571"
     },
     {
       "name": "KeygraphHQ/shannon",
@@ -24,7 +24,7 @@
       "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
       "language": "TypeScript",
       "stars_gained": "178",
-      "stars_total": "55,804"
+      "stars_total": "55,984"
     },
     {
       "name": "opendatalab/MinerU",
@@ -32,7 +32,7 @@
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "language": "Python",
       "stars_gained": "971",
-      "stars_total": "90,292"
+      "stars_total": "90,547"
     },
     {
       "name": "soxoj/maigret",
@@ -40,7 +40,7 @@
       "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
       "language": "Python",
       "stars_gained": "134",
-      "stars_total": "42,670"
+      "stars_total": "42,899"
     },
     {
       "name": "firecrawl/firecrawl",
@@ -48,7 +48,7 @@
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
       "stars_gained": "1,192",
-      "stars_total": "227,003"
+      "stars_total": "227,328"
     },
     {
       "name": "shinyobjectz/raea",
@@ -56,7 +56,7 @@
       "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
       "language": "TypeScript",
       "stars_gained": "430",
-      "stars_total": "9,096"
+      "stars_total": "9,522"
     },
     {
       "name": "hatchet-dev/hatchet",
@@ -64,15 +64,15 @@
       "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
       "language": "Go",
       "stars_gained": "22",
-      "stars_total": "8,632"
+      "stars_total": "8,741"
     },
     {
       "name": "bytedance/deer-flow",
       "url": "https://github.com/bytedance/deer-flow",
       "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
       "language": "Python",
-      "stars_gained": "329",
-      "stars_total": "88,067"
+      "stars_gained": "403",
+      "stars_total": "88,249"
     },
     {
       "name": "physicsdolphin/nv-uefi-unlocker",
@@ -80,7 +80,7 @@
       "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
       "language": "Rust",
       "stars_gained": "1,777",
-      "stars_total": "7,136"
+      "stars_total": "7,722"
     }
   ],
   "week": [
@@ -90,7 +90,7 @@
       "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
       "stars_gained": "8,288",
-      "stars_total": "24,842"
+      "stars_total": "24,957"
     },
     {
       "name": "0x0funky/agent-sprite-forge",
@@ -98,7 +98,7 @@
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
       "stars_gained": "7,338",
-      "stars_total": "15,586"
+      "stars_total": "15,912"
     },
     {
       "name": "kalil0321/reverse-api-engineer",
@@ -106,7 +106,7 @@
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
       "stars_gained": "7,506",
-      "stars_total": "16,807"
+      "stars_total": "17,261"
     },
     {
       "name": "opendatalab/MinerU",
@@ -114,7 +114,7 @@
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "language": "Python",
       "stars_gained": "3,770",
-      "stars_total": "90,292"
+      "stars_total": "90,548"
     },
     {
       "name": "Panniantong/Agent-Reach",
@@ -122,7 +122,7 @@
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "language": "Python",
       "stars_gained": "8,092",
-      "stars_total": "131,638"
+      "stars_total": "131,763"
     },
     {
       "name": "BitterSecurity/Decepticon",
@@ -130,7 +130,7 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "stars_gained": "8,483",
-      "stars_total": "32,844"
+      "stars_total": "33,144"
     },
     {
       "name": "nextlevelbuilder/ui-ux-pro-max-skill",
@@ -138,7 +138,7 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
       "stars_gained": "8,594",
-      "stars_total": "177,138"
+      "stars_total": "177,338"
     },
     {
       "name": "anhao/ai-pose-gallery-zh",
@@ -146,7 +146,7 @@
       "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
       "language": "TypeScript",
       "stars_gained": "2,377",
-      "stars_total": "13,612"
+      "stars_total": "13,715"
     },
     {
       "name": "sergebulaev/linkedin-skills",
@@ -154,7 +154,7 @@
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
       "language": "Python",
       "stars_gained": "2,790",
-      "stars_total": "9,715"
+      "stars_total": "9,780"
     },
     {
       "name": "shinyobjectz/raea",
@@ -162,7 +162,7 @@
       "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
       "language": "TypeScript",
       "stars_gained": "2,202",
-      "stars_total": "9,096"
+      "stars_total": "9,523"
     }
   ],
   "month": [
@@ -172,7 +172,7 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "stars_gained": "24,528",
-      "stars_total": "32,844"
+      "stars_total": "33,142"
     },
     {
       "name": "jesdga95/basalt",
@@ -180,7 +180,7 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
       "stars_gained": "8,831",
-      "stars_total": "11,363"
+      "stars_total": "11,435"
     },
     {
       "name": "Leonxlnx/cinetic",
@@ -188,7 +188,7 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
       "stars_gained": "14,739",
-      "stars_total": "16,719"
+      "stars_total": "16,937"
     },
     {
       "name": "0x0funky/agent-sprite-forge",
@@ -196,7 +196,7 @@
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
       "stars_gained": "8,223",
-      "stars_total": "15,586"
+      "stars_total": "15,909"
     },
     {
       "name": "langbot-app/LangBot",
@@ -204,7 +204,7 @@
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
       "stars_gained": "8,916",
-      "stars_total": "28,240"
+      "stars_total": "28,288"
     },
     {
       "name": "google-gemini/demolab",
@@ -212,7 +212,7 @@
       "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
       "language": "JavaScript",
       "stars_gained": "9,640",
-      "stars_total": "12,218"
+      "stars_total": "12,274"
     },
     {
       "name": "BaaRai/ARTEX",
@@ -220,7 +220,7 @@
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
       "stars_gained": "34,314",
-      "stars_total": "60,596"
+      "stars_total": "60,972"
     },
     {
       "name": "stablyai/orca",
@@ -228,7 +228,7 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "stars_gained": "81,784",
-      "stars_total": "227,761"
+      "stars_total": "228,241"
     },
     {
       "name": "Thysrael/Horizon",
@@ -236,7 +236,7 @@
       "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
       "stars_gained": "9,290",
-      "stars_total": "24,842"
+      "stars_total": "24,957"
     },
     {
       "name": "openai/plugins",
@@ -244,7 +244,7 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "stars_gained": "5,336",
-      "stars_total": "13,707"
+      "stars_total": "13,741"
     }
   ],
   "year": [
@@ -254,7 +254,7 @@
       "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
       "language": "TypeScript",
       "stars_gained": "",
-      "stars_total": "518,013"
+      "stars_total": "518,339"
     },
     {
       "name": "mattpocock/skills",
@@ -262,7 +262,7 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "stars_gained": "",
-      "stars_total": "363,215"
+      "stars_total": "363,572"
     },
     {
       "name": "affaan-m/ECC",
@@ -270,7 +270,7 @@
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "language": "JavaScript",
       "stars_gained": "",
-      "stars_total": "332,520"
+      "stars_total": "332,699"
     },
     {
       "name": "deepseek-ai/deepseek-harness",
@@ -278,7 +278,7 @@
       "description": "DeepSeek Harness: Everything is a Plugin.",
       "language": "TypeScript",
       "stars_gained": "",
-      "stars_total": "303,279"
+      "stars_total": "303,390"
     },
     {
       "name": "multica-ai/andrej-karpathy-skills",
@@ -286,7 +286,7 @@
       "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
       "language": "",
       "stars_gained": "",
-      "stars_total": "244,254"
+      "stars_total": "244,306"
     },
     {
       "name": "stablyai/orca",
@@ -294,7 +294,7 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "stars_gained": "",
-      "stars_total": "227,761"
+      "stars_total": "228,242"
     },
     {
       "name": "DietrichGebert/ponytail",
@@ -302,7 +302,7 @@
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
       "stars_gained": "",
-      "stars_total": "223,051"
+      "stars_total": "223,220"
     },
     {
       "name": "ultraworkers/claw-code",
@@ -310,7 +310,7 @@
       "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
       "language": "Rust",
       "stars_gained": "",
-      "stars_total": "194,030"
+      "stars_total": "194,027"
     },
     {
       "name": "Graphify-Labs/graphify",
@@ -318,7 +318,7 @@
       "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
       "language": "Python",
       "stars_gained": "",
-      "stars_total": "167,428"
+      "stars_total": "167,559"
     },
     {
       "name": "VoltAgent/awesome-design-md",
@@ -326,7 +326,7 @@
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": "",
       "stars_gained": "",
-      "stars_total": "149,742"
+      "stars_total": "149,889"
     }
   ]
 }
