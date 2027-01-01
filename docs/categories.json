@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T06:47:37+00:00",
+ "updated": "2027-01-01T19:48:45+00:00",
  "categories": [
   {
    "id": "skills",
@@ -10,7 +10,7 @@
      "html_url": "https://github.com/morluto/rea",
      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
      "language": "TypeScript",
-     "stargazers_count": 518584,
+     "stargazers_count": 519271,
      "pushed_at": "2026-12-30T17:27:47Z",
      "topics": [
       "agent-skills",
@@ -25,8 +25,8 @@
      "html_url": "https://github.com/affaan-m/ECC",
      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
      "language": "JavaScript",
-     "stargazers_count": 332804,
-     "pushed_at": "2027-01-01T06:43:09Z",
+     "stargazers_count": 333058,
+     "pushed_at": "2027-01-01T14:37:42Z",
      "topics": [
       "ai-agents",
       "anthropic",
@@ -40,8 +40,8 @@
      "html_url": "https://github.com/NousResearch/hermes-agent",
      "description": "The agent that grows with you",
      "language": "Python",
-     "stargazers_count": 278622,
-     "pushed_at": "2027-01-01T06:44:19Z",
+     "stargazers_count": 278754,
+     "pushed_at": "2027-01-01T19:43:39Z",
      "topics": [
       "ai",
       "ai-agent",
@@ -55,8 +55,8 @@
      "html_url": "https://github.com/stablyai/orca",
      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
      "language": "TypeScript",
-     "stargazers_count": 228665,
-     "pushed_at": "2027-01-01T06:45:41Z",
+     "stargazers_count": 229684,
+     "pushed_at": "2027-01-01T19:47:37Z",
      "topics": [
       "ade",
       "agent-ide",
@@ -70,7 +70,7 @@
      "html_url": "https://github.com/DietrichGebert/ponytail",
      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
      "language": "JavaScript",
-     "stargazers_count": 223355,
+     "stargazers_count": 223735,
      "pushed_at": "2026-12-14T17:44:57Z",
      "topics": [
       "agent-skills",
@@ -85,8 +85,8 @@
      "html_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
      "language": "Python",
-     "stargazers_count": 177501,
-     "pushed_at": "2026-12-29T04:06:52Z",
+     "stargazers_count": 177866,
+     "pushed_at": "2027-01-01T19:04:43Z",
      "topics": [
       "ai-skills",
       "antigravity",
@@ -100,8 +100,8 @@
      "html_url": "https://github.com/Graphify-Labs/graphify",
      "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
      "language": "Python",
-     "stargazers_count": 167670,
-     "pushed_at": "2026-12-30T18:31:34Z",
+     "stargazers_count": 167977,
+     "pushed_at": "2027-01-01T14:54:31Z",
      "topics": [
       "ai-agents",
       "antigravity",
@@ -115,8 +115,8 @@
      "html_url": "https://github.com/farion1231/cc-switch",
      "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
      "language": "Rust",
-     "stargazers_count": 165577,
-     "pushed_at": "2027-01-01T05:11:32Z",
+     "stargazers_count": 165678,
+     "pushed_at": "2027-01-01T15:36:19Z",
      "topics": [
       "ai-tools",
       "claude-code",
@@ -130,7 +130,7 @@
      "html_url": "https://github.com/anthropics/claude-code",
      "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
      "language": "TypeScript",
-     "stargazers_count": 161150,
+     "stargazers_count": 161194,
      "pushed_at": "2026-12-31T21:25:19Z",
      "topics": []
     },
@@ -139,8 +139,8 @@
      "html_url": "https://github.com/garrytan/gstack",
      "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
      "language": "TypeScript",
-     "stargazers_count": 146718,
-     "pushed_at": "2027-01-01T06:42:06Z",
+     "stargazers_count": 146789,
+     "pushed_at": "2027-01-01T17:31:03Z",
      "topics": [
       "agent-skills",
       "ai-agents",
@@ -154,7 +154,7 @@
      "html_url": "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools",
      "description": "FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models",
      "language": "",
-     "stargazers_count": 145328,
+     "stargazers_count": 145333,
      "pushed_at": "2026-10-12T15:19:01Z",
      "topics": [
       "ai",
@@ -169,8 +169,8 @@
      "html_url": "https://github.com/Leonxlnx/taste-skill",
      "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
      "language": "JavaScript",
-     "stargazers_count": 136002,
-     "pushed_at": "2026-12-28T16:57:34Z",
+     "stargazers_count": 136227,
+     "pushed_at": "2027-01-01T19:33:22Z",
      "topics": [
       "agent-skills",
       "ai-agents",
@@ -190,8 +190,8 @@
      "html_url": "https://github.com/n8n-io/n8n",
      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
      "language": "TypeScript",
-     "stargazers_count": 216176,
-     "pushed_at": "2027-01-01T06:14:10Z",
+     "stargazers_count": 216230,
+     "pushed_at": "2027-01-01T17:05:06Z",
      "topics": [
       "ai",
       "apis",
@@ -201,12 +201,27 @@
      ]
     },
     {
+     "full_name": "tt-a1i/archify",
+     "html_url": "https://github.com/tt-a1i/archify",
+     "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill & MCP server for Claude Code, Codex, Cursor and more.",
+     "language": "JavaScript",
+     "stargazers_count": 116723,
+     "pushed_at": "2027-01-01T13:43:56Z",
+     "topics": [
+      "agent-skills",
+      "ai-agents",
+      "architecture-diagram",
+      "claude-code",
+      "claude-skills"
+     ]
+    },
+    {
      "full_name": "D4Vinci/Scrapling",
      "html_url": "https://github.com/D4Vinci/Scrapling",
      "description": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
      "language": "Python",
-     "stargazers_count": 111239,
-     "pushed_at": "2026-12-31T22:11:19Z",
+     "stargazers_count": 111293,
+     "pushed_at": "2027-01-01T17:05:30Z",
      "topics": [
       "ai",
       "ai-scraping",
@@ -220,7 +235,7 @@
      "html_url": "https://github.com/google-gemini/gemini-cli",
      "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
      "language": "TypeScript",
-     "stargazers_count": 110498,
+     "stargazers_count": 110516,
      "pushed_at": "2027-01-01T01:59:53Z",
      "topics": [
       "ai",
@@ -235,7 +250,7 @@
      "html_url": "https://github.com/punkpeye/awesome-mcp-servers",
      "description": "A collection of MCP servers.",
      "language": "",
-     "stargazers_count": 99796,
+     "stargazers_count": 99810,
      "pushed_at": "2026-12-29T19:48:26Z",
      "topics": [
       "ai",
@@ -247,8 +262,8 @@
      "html_url": "https://github.com/koala73/worldmonitor",
      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
      "language": "TypeScript",
-     "stargazers_count": 96683,
-     "pushed_at": "2027-01-01T06:30:42Z",
+     "stargazers_count": 96741,
+     "pushed_at": "2027-01-01T19:47:34Z",
      "topics": [
       "agent",
       "ai",
@@ -262,7 +277,7 @@
      "html_url": "https://github.com/mvanhorn/last30days-skill",
      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
      "language": "Python",
-     "stargazers_count": 89216,
+     "stargazers_count": 89319,
      "pushed_at": "2027-01-01T06:29:00Z",
      "topics": [
       "agent-skills",
@@ -277,8 +292,8 @@
      "html_url": "https://github.com/ruvnet/ruflo",
      "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
      "language": "TypeScript",
-     "stargazers_count": 85877,
-     "pushed_at": "2027-01-01T06:41:42Z",
+     "stargazers_count": 85936,
+     "pushed_at": "2027-01-01T19:27:19Z",
      "topics": [
       "agent-memory",
       "agent-orchestration",
@@ -292,8 +307,8 @@
      "html_url": "https://github.com/headroomlabs-ai/headroom",
      "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
      "language": "Python",
-     "stargazers_count": 82873,
-     "pushed_at": "2027-01-01T04:51:19Z",
+     "stargazers_count": 82914,
+     "pushed_at": "2027-01-01T18:14:32Z",
      "topics": [
       "agent",
       "ai",
@@ -307,7 +322,7 @@
      "html_url": "https://github.com/upstash/context7",
      "description": "Context7 Platform -- Up-to-date docs for AI agents",
      "language": "TypeScript",
-     "stargazers_count": 67224,
+     "stargazers_count": 67246,
      "pushed_at": "2027-01-01T02:01:28Z",
      "topics": [
       "llm",
@@ -321,7 +336,7 @@
      "html_url": "https://github.com/sansan0/TrendRadar",
      "description": "⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, web search, MCP & smart alerts.🎯 告别信息过载，你的 AI     舆情监控助手与热点筛选工具！聚合多平台热点 + RSS 订阅 + 定时联网搜索，支持关键词与 AI 智能筛选。AI 翻译 + AI 分析简报直推手机，支持接入 MCP     架构，赋能 AI 自然语言对话分析、实时检索、情感洞察与趋势预测。支持 Docker，数据本地/云端自持。集成微信/飞书/钉钉/Telegram/邮件/ntfy/Bark/Slack     等渠道智能推送。",
      "language": "TypeScript",
-     "stargazers_count": 65203,
+     "stargazers_count": 65304,
      "pushed_at": "2026-12-26T12:41:40Z",
      "topics": [
       "ai",
@@ -336,7 +351,7 @@
      "html_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
      "description": "Chrome DevTools for coding agents",
      "language": "TypeScript",
-     "stargazers_count": 65073,
+     "stargazers_count": 65114,
      "pushed_at": "2026-12-30T12:28:44Z",
      "topics": [
       "browser",
@@ -344,19 +359,6 @@
       "chrome-devtools",
       "debugging",
       "devtools"
-     ]
-    },
-    {
-     "full_name": "zylon-ai/private-gpt",
-     "html_url": "https://github.com/zylon-ai/private-gpt",
-     "description": "Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-to-sql, and more. Works with any OpenAI-compatible inference server.",
-     "language": "Python",
-     "stargazers_count": 57707,
-     "pushed_at": "2026-12-31T05:46:26Z",
-     "topics": [
-      "ai",
-      "ai-tools",
-      "on-premise"
      ]
     }
    ]
@@ -370,7 +372,7 @@
      "html_url": "https://github.com/apify/apify-mcp-server",
      "description": "The Apify MCP server enables your AI agents to extract data from social media, search engines, maps, e-commerce sites, or any other website using thousands of ready-made scrapers, crawlers, and automation tools available on the Apify Store.",
      "language": "TypeScript",
-     "stargazers_count": 23412,
+     "stargazers_count": 23480,
      "pushed_at": "2026-12-31T17:35:23Z",
      "topics": [
       "agents",
@@ -384,7 +386,7 @@
      "html_url": "https://github.com/cporter202/API-mega-list",
      "description": "This GitHub repo is a powerhouse collection of APIs you can start using immediately to build everything from simple automations to full-scale applications. One of the most valuable API lists on GitHub—period. 💪",
      "language": "JavaScript",
-     "stargazers_count": 8605,
+     "stargazers_count": 8610,
      "pushed_at": "2026-12-24T18:39:21Z",
      "topics": [
       "ai-tools",
@@ -399,7 +401,7 @@
      "html_url": "https://github.com/leaperone/MultiPost-Extension",
      "description": "A browser extension that helps users publish content to multiple social media platforms with one click.",
      "language": "TypeScript",
-     "stargazers_count": 4043,
+     "stargazers_count": 4046,
      "pushed_at": "2026-12-31T08:03:20Z",
      "topics": [
       "article",
@@ -414,7 +416,7 @@
      "html_url": "https://github.com/CzzzzzzJ/mdldm-maitian",
      "description": "麦田：自媒体多平台发布中控与数据监控（B站/抖音/小红书/视频号/YouTube/X），飞书卡片通知 + 数据大屏",
      "language": "C",
-     "stargazers_count": 3527,
+     "stargazers_count": 3544,
      "pushed_at": "2026-12-30T10:18:03Z",
      "topics": [
       "automation",
@@ -438,7 +440,7 @@
      "html_url": "https://github.com/gitcoffee-os/postbot",
      "description": "PostBot 内容同步助手 一款开源的多平台内容同步分发生产力工具。 支持将文章、笔记、动态、图片、视频、音频等内容，一键同步发布至主流媒体平台。覆盖微信/微博/今日头条/小红书/知乎/百家号/企鹅号/视频号/抖音/快手/哔哩哔哩（B站）等国内主流媒体平台，可轻松扩展兼容 X（Twitter）、Facebook、Instagram、TikTok、YouTube、LinkedIn 等国际媒体平台。",
      "language": "TypeScript",
-     "stargazers_count": 1941,
+     "stargazers_count": 1942,
      "pushed_at": "2026-12-26T14:04:45Z",
      "topics": [
       "article",
@@ -453,7 +455,7 @@
      "html_url": "https://github.com/blotato/contentskills",
      "description": "Content Skills for AI Agents: create videos, edit videos, full video editor, write scripts, 1000+ effects, post to social media, and create DM automations. Ready-to-deploy whitelabel for your agency & SaaS.",
      "language": "JavaScript",
-     "stargazers_count": 1419,
+     "stargazers_count": 1423,
      "pushed_at": "2027-01-01T00:38:39Z",
      "topics": [
       "agent-skills",
@@ -534,7 +536,7 @@
      "html_url": "https://github.com/ShareX/ShareX",
      "description": "ShareX is a free and open-source application that enables users to capture or record any area of their screen with a single keystroke. It also supports uploading images, text, and various file types to a wide range of destinations.",
      "language": "C#",
-     "stargazers_count": 42924,
+     "stargazers_count": 42945,
      "pushed_at": "2026-12-28T23:25:24Z",
      "topics": [
       "avalonia",
@@ -549,8 +551,8 @@
      "html_url": "https://github.com/Anil-matcha/Open-Generative-AI",
      "description": "Uncensored AI Image & Video Generator — Free AI image & video generation studio with 1000+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.",
      "language": "JavaScript",
-     "stargazers_count": 41025,
-     "pushed_at": "2026-12-31T10:54:27Z",
+     "stargazers_count": 41122,
+     "pushed_at": "2027-01-01T18:50:41Z",
      "topics": [
       "ai-image-generation",
       "ai-video-generation",
@@ -564,8 +566,8 @@
      "html_url": "https://github.com/invoke-ai/InvokeAI",
      "description": "Invoke is a leading creative engine that uses image and video generation models to empower professionals, artists, and enthusiasts to generate and create visual media using the latest AI-driven technologies. The solution offers an industry-leading application interface, and serves as the foundation for multiple commercial products.",
      "language": "Python",
-     "stargazers_count": 29542,
-     "pushed_at": "2027-01-01T06:29:20Z",
+     "stargazers_count": 29547,
+     "pushed_at": "2027-01-01T15:15:37Z",
      "topics": [
       "ai-art",
       "artificial-intelligence",
@@ -579,7 +581,7 @@
      "html_url": "https://github.com/HBAI-Ltd/Toonflow-app",
      "description": "短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作、智能分镜、角色与场景资产管理、图像生成和视频生成。融合无限画布、AI Agent 与可视化工作流，支持本地部署、自选模型、跨平台客户端、MCP 与插件扩展。Open-source AI short drama and motion comic creation tool with an infinite canvas, AI agents, storyboarding, image and video generation. Self-hosted and extensible, with a canvas-based approach similar to LibTV and TapNow.",
      "language": "TypeScript",
-     "stargazers_count": 26044,
+     "stargazers_count": 26085,
      "pushed_at": "2026-12-31T12:46:20Z",
      "topics": [
       "ai-agents",
@@ -594,8 +596,8 @@
      "html_url": "https://github.com/PurpleDoubleD/locally-uncensored",
      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
      "language": "TypeScript",
-     "stargazers_count": 10800,
-     "pushed_at": "2026-12-31T14:21:25Z",
+     "stargazers_count": 10828,
+     "pushed_at": "2027-01-01T19:47:52Z",
      "topics": [
       "agent",
       "ai-chat",
@@ -624,8 +626,8 @@
      "html_url": "https://github.com/WinMerge/winmerge",
      "description": "WinMerge is an Open Source differencing and merging tool for Windows. WinMerge can compare both folders and files, presenting differences in a visual text format that is easy to understand and handle.",
      "language": "C++",
-     "stargazers_count": 9568,
-     "pushed_at": "2027-01-01T02:36:04Z",
+     "stargazers_count": 9569,
+     "pushed_at": "2027-01-01T14:15:26Z",
      "topics": [
       "c-plus-plus",
       "compare-files",
@@ -639,8 +641,8 @@
      "html_url": "https://github.com/Forget-C/Jellyfish",
      "description": "开源 AI短剧生成与短剧制作工作台，支持剧本拆解、短剧分镜、角色一致性管理和视频生成。Open-source AI short drama studio for storyboarding and video generation.",
      "language": "Python",
-     "stargazers_count": 7851,
-     "pushed_at": "2026-12-29T12:56:56Z",
+     "stargazers_count": 7859,
+     "pushed_at": "2027-01-01T13:34:32Z",
      "topics": [
       "ai",
       "ai-short-drama",
@@ -654,7 +656,7 @@
      "html_url": "https://github.com/Likely7/Veyra-NRVideo",
      "description": "Bring PS5 GTA6 to 120FPS with DLSS 5. An advanced Windows video player and capture enhancement tool featuring real-time preview for videos, images, and capture card sources. Combine AI-powered Super Resolution, DLSS5 image enhancement, and Frame Generation to deliver a next-generation visual experience.",
      "language": "C++",
-     "stargazers_count": 7424,
+     "stargazers_count": 7429,
      "pushed_at": "2026-12-27T00:14:04Z",
      "topics": []
     },
@@ -663,7 +665,7 @@
      "html_url": "https://github.com/YILS-LIN/short-video-factory",
      "description": "一键生成产品营销与泛内容短视频，AI批量自动剪辑，高颜值跨平台桌面端工具 One click generation of product marketing and general content short videos, AI batch automatic cliping, beautiful cross platform desktop tool",
      "language": "TypeScript",
-     "stargazers_count": 6587,
+     "stargazers_count": 6596,
      "pushed_at": "2026-12-29T06:37:37Z",
      "topics": [
       "ai",
@@ -691,10 +693,10 @@
     {
      "full_name": "off-grid-ai/OGAM",
      "html_url": "https://github.com/off-grid-ai/OGAM",
-     "description": "The Swiss Army Knife of Offline AI. Chat, see, speak, and generate images on your phone or Mac — GGUF LLMs, vision, Whisper speech-to-text, Stable Diffusion, tool calling, and local-network servers. Runs on your CPU, GPU, or NPU. No account, no API key, zero data leaves your device.",
+     "description": "The Swiss Army Knife of Offline AI. Chat, see, speak, and generate images on your phone and your computer (Mac, Windows, Linux) — GGUF LLMs, vision, Whisper speech-to-text, Stable Diffusion, tool calling, and local-network servers. Runs on your CPU, GPU, or NPU. No account, no API key, zero data leaves your device.",
      "language": "TypeScript",
-     "stargazers_count": 4030,
-     "pushed_at": "2026-12-31T16:02:40Z",
+     "stargazers_count": 4031,
+     "pushed_at": "2027-01-01T19:45:05Z",
      "topics": [
       "android",
       "edge-ai",
@@ -714,8 +716,8 @@
      "html_url": "https://github.com/n8n-io/n8n",
      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
      "language": "TypeScript",
-     "stargazers_count": 216176,
-     "pushed_at": "2027-01-01T06:14:10Z",
+     "stargazers_count": 216230,
+     "pushed_at": "2027-01-01T17:05:06Z",
      "topics": [
       "ai",
       "apis",
@@ -729,8 +731,8 @@
      "html_url": "https://github.com/Significant-Gravitas/AutoGPT",
      "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
      "language": "Python",
-     "stargazers_count": 188857,
-     "pushed_at": "2027-01-01T06:46:36Z",
+     "stargazers_count": 188878,
+     "pushed_at": "2027-01-01T19:46:18Z",
      "topics": [
       "agentic-ai",
       "agentic-workflow",
@@ -744,7 +746,7 @@
      "html_url": "https://github.com/langgenius/dify",
      "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
      "language": "Python",
-     "stargazers_count": 164060,
+     "stargazers_count": 164081,
      "pushed_at": "2026-12-31T09:52:14Z",
      "topics": [
       "agent",
@@ -759,7 +761,7 @@
      "html_url": "https://github.com/harry0703/MoneyPrinterTurbo",
      "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
      "language": "Python",
-     "stargazers_count": 151660,
+     "stargazers_count": 151719,
      "pushed_at": "2027-01-01T02:27:56Z",
      "topics": [
       "ai-video-generator",
@@ -774,7 +776,7 @@
      "html_url": "https://github.com/Panniantong/Agent-Reach",
      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
      "language": "Python",
-     "stargazers_count": 131870,
+     "stargazers_count": 132134,
      "pushed_at": "2026-12-28T09:25:09Z",
      "topics": [
       "agent-infrastructure",
@@ -789,8 +791,8 @@
      "html_url": "https://github.com/paperclipai/paperclip",
      "description": "The open-source app everyone uses to manage agents at work",
      "language": "TypeScript",
-     "stargazers_count": 126004,
-     "pushed_at": "2027-01-01T06:44:13Z",
+     "stargazers_count": 126174,
+     "pushed_at": "2027-01-01T19:47:50Z",
      "topics": [
       "acpx",
       "agent-orchestration",
@@ -804,7 +806,7 @@
      "html_url": "https://github.com/mvanhorn/last30days-skill",
      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
      "language": "Python",
-     "stargazers_count": 89216,
+     "stargazers_count": 89319,
      "pushed_at": "2027-01-01T06:29:00Z",
      "topics": [
       "agent-skills",
@@ -819,7 +821,7 @@
      "html_url": "https://github.com/ComposioHQ/awesome-claude-skills",
      "description": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows",
      "language": "Python",
-     "stargazers_count": 82599,
+     "stargazers_count": 82626,
      "pushed_at": "2026-09-18T07:16:11Z",
      "topics": [
       "agent-skills",
@@ -834,7 +836,7 @@
      "html_url": "https://github.com/vercel-labs/agent-browser",
      "description": "Browser automation CLI for AI agents",
      "language": "Rust",
-     "stargazers_count": 57172,
+     "stargazers_count": 57204,
      "pushed_at": "2026-12-30T21:12:20Z",
      "topics": []
     },
@@ -843,8 +845,8 @@
      "html_url": "https://github.com/CherryHQ/cherry-studio",
      "description": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
      "language": "TypeScript",
-     "stargazers_count": 55033,
-     "pushed_at": "2027-01-01T06:46:57Z",
+     "stargazers_count": 55056,
+     "pushed_at": "2027-01-01T19:42:06Z",
      "topics": [
       "agent-skills",
       "agent-workspace",
@@ -858,8 +860,8 @@
      "html_url": "https://github.com/HKUDS/nanobot",
      "description": "Your lightweight open-source personal agent.",
      "language": "Python",
-     "stargazers_count": 51162,
-     "pushed_at": "2027-01-01T06:19:41Z",
+     "stargazers_count": 51176,
+     "pushed_at": "2027-01-01T18:05:34Z",
      "topics": [
       "agent-framework",
       "ai-agent",
@@ -873,8 +875,8 @@
      "html_url": "https://github.com/JCodesMore/ai-website-cloner-template",
      "description": "Clone any website with one command using AI coding agents",
      "language": "TypeScript",
-     "stargazers_count": 41733,
-     "pushed_at": "2027-01-01T00:42:47Z",
+     "stargazers_count": 41755,
+     "pushed_at": "2027-01-01T07:26:20Z",
      "topics": [
       "ai",
       "ai-agents",
@@ -894,8 +896,8 @@
      "html_url": "https://github.com/firecrawl/firecrawl",
      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
      "language": "TypeScript",
-     "stargazers_count": 227575,
-     "pushed_at": "2026-12-31T20:42:32Z",
+     "stargazers_count": 228155,
+     "pushed_at": "2027-01-01T16:36:40Z",
      "topics": [
       "ai",
       "ai-agents",
@@ -909,7 +911,7 @@
      "html_url": "https://github.com/browser-use/browser-use",
      "description": "Stealth browser infrastructure for AI agents.",
      "language": "Python",
-     "stargazers_count": 124784,
+     "stargazers_count": 124830,
      "pushed_at": "2026-12-28T19:28:53Z",
      "topics": [
       "ai-agents",
@@ -924,8 +926,8 @@
      "html_url": "https://github.com/D4Vinci/Scrapling",
      "description": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
      "language": "Python",
-     "stargazers_count": 111239,
-     "pushed_at": "2026-12-31T22:11:19Z",
+     "stargazers_count": 111293,
+     "pushed_at": "2027-01-01T17:05:30Z",
      "topics": [
       "ai",
       "ai-scraping",
@@ -939,7 +941,7 @@
      "html_url": "https://github.com/unclecode/crawl4ai",
      "description": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powers it, and you can self-host it.",
      "language": "Python",
-     "stargazers_count": 89657,
+     "stargazers_count": 89687,
      "pushed_at": "2026-12-25T15:59:14Z",
      "topics": [
       "ai",
@@ -954,8 +956,8 @@
      "html_url": "https://github.com/scrapy/scrapy",
      "description": "Scrapy, a fast high-level web crawling & scraping framework for Python.",
      "language": "Python",
-     "stargazers_count": 66084,
-     "pushed_at": "2026-12-28T11:33:56Z",
+     "stargazers_count": 66086,
+     "pushed_at": "2027-01-01T19:33:27Z",
      "topics": [
       "crawler",
       "crawling",
@@ -969,7 +971,7 @@
      "html_url": "https://github.com/DataTalksClub/data-engineering-zoomcamp",
      "description": "Data Engineering Zoomcamp is a free 12-week course on building production-ready data pipelines. Join the course here 👇🏼",
      "language": "Jupyter Notebook",
-     "stargazers_count": 47703,
+     "stargazers_count": 47708,
      "pushed_at": "2026-12-27T12:38:53Z",
      "topics": [
       "course",
@@ -984,8 +986,8 @@
      "html_url": "https://github.com/JCodesMore/ai-website-cloner-template",
      "description": "Clone any website with one command using AI coding agents",
      "language": "TypeScript",
-     "stargazers_count": 41733,
-     "pushed_at": "2027-01-01T00:42:47Z",
+     "stargazers_count": 41755,
+     "pushed_at": "2027-01-01T07:26:20Z",
      "topics": [
       "ai",
       "ai-agents",
@@ -999,7 +1001,7 @@
      "html_url": "https://github.com/dgtlmoon/changedetection.io",
      "description": "Best and simplest tool for website change detection, web page monitoring, and website change alerts. Perfect for tracking content changes, price drops, restock alerts, and website defacement monitoring— MCP included! all for free or enjoy our SaaS plan!",
      "language": "Python",
-     "stargazers_count": 36796,
+     "stargazers_count": 36800,
      "pushed_at": "2027-01-01T00:33:35Z",
      "topics": [
       "back-in-stock",
@@ -1014,7 +1016,7 @@
      "html_url": "https://github.com/CloakHQ/CloakBrowser",
      "description": "Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 50+ tests passed.",
      "language": "Python",
-     "stargazers_count": 36524,
+     "stargazers_count": 36589,
      "pushed_at": "2026-12-31T14:24:48Z",
      "topics": [
       "ai-agents",
@@ -1029,7 +1031,7 @@
      "html_url": "https://github.com/ScrapeGraphAI/Scrapegraph-ai",
      "description": "Python scraper based on AI",
      "language": "Python",
-     "stargazers_count": 33283,
+     "stargazers_count": 33286,
      "pushed_at": "2026-10-06T08:27:54Z",
      "topics": [
       "ai-crawler",
@@ -1044,8 +1046,8 @@
      "html_url": "https://github.com/kestra-io/kestra",
      "description": "Orchestrate everything, everywhere. The open-source control plane for workflows across data, infrastructure, business processes and AI agents. Declarative YAML, event-driven, any language, Git-versioned, scalable to millions of executions.",
      "language": "Java",
-     "stargazers_count": 30636,
-     "pushed_at": "2027-01-01T05:24:50Z",
+     "stargazers_count": 30638,
+     "pushed_at": "2027-01-01T10:10:58Z",
      "topics": [
       "ai-agents",
       "automation",
@@ -1059,8 +1061,8 @@
      "html_url": "https://github.com/apify/crawlee",
      "description": "Crawlee—A web scraping and browser automation library for Node.js to build reliable crawlers. In JavaScript and TypeScript. Extract data for AI, LLMs, RAG, or GPTs. Download HTML, PDF, JPG, PNG, and other files from websites. Works with Puppeteer, Playwright, Cheerio, JSDOM, and raw HTTP. Both headful and headless mode. With proxy rotation.",
      "language": "TypeScript",
-     "stargazers_count": 26892,
-     "pushed_at": "2027-01-01T01:04:38Z",
+     "stargazers_count": 26901,
+     "pushed_at": "2027-01-01T19:31:00Z",
      "topics": [
       "apify",
       "automation",
@@ -1080,7 +1082,7 @@
      "html_url": "https://github.com/donnemartin/system-design-primer",
      "description": "Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards.",
      "language": "Python",
-     "stargazers_count": 382463,
+     "stargazers_count": 382562,
      "pushed_at": "2026-09-15T01:10:09Z",
      "topics": [
       "design",
@@ -1095,7 +1097,7 @@
      "html_url": "https://github.com/VoltAgent/awesome-design-md",
      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
      "language": "",
-     "stargazers_count": 149999,
+     "stargazers_count": 150248,
      "pushed_at": "2026-12-21T15:13:32Z",
      "topics": [
       "awesome-list",
@@ -1110,8 +1112,8 @@
      "html_url": "https://github.com/shadcn-ui/ui",
      "description": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
      "language": "TypeScript",
-     "stargazers_count": 132193,
-     "pushed_at": "2026-12-31T18:17:48Z",
+     "stargazers_count": 132241,
+     "pushed_at": "2027-01-01T19:46:46Z",
      "topics": [
       "ai",
       "base-ui",
@@ -1125,8 +1127,8 @@
      "html_url": "https://github.com/mui/material-ui",
      "description": "Material UI: Comprehensive React component library that implements Google's Material Design. Free forever.",
      "language": "JavaScript",
-     "stargazers_count": 99621,
-     "pushed_at": "2027-01-01T00:32:17Z",
+     "stargazers_count": 99622,
+     "pushed_at": "2027-01-01T15:13:14Z",
      "topics": [
       "design-system",
       "material-design",
@@ -1140,7 +1142,7 @@
      "html_url": "https://github.com/ByteByteGoHq/system-design-101",
      "description": "Explain complex systems using visuals and simple terms. Help you prepare for system design interviews.",
      "language": "",
-     "stargazers_count": 92216,
+     "stargazers_count": 92252,
      "pushed_at": "2026-12-26T23:50:16Z",
      "topics": [
       "aws",
@@ -1155,7 +1157,7 @@
      "html_url": "https://github.com/karanpratapsingh/system-design",
      "description": "Learn how to design systems at scale and prepare for system design interviews",
      "language": "",
-     "stargazers_count": 47728,
+     "stargazers_count": 47739,
      "pushed_at": "2026-12-13T22:47:30Z",
      "topics": [
       "architecture",
@@ -1170,7 +1172,7 @@
      "html_url": "https://github.com/ColorlibHQ/AdminLTE",
      "description": "AdminLTE - Free admin dashboard template based on Bootstrap 5",
      "language": "Astro",
-     "stargazers_count": 45723,
+     "stargazers_count": 45724,
      "pushed_at": "2027-01-01T03:04:23Z",
      "topics": [
       "admin",
@@ -1185,7 +1187,7 @@
      "html_url": "https://github.com/ashishps1/awesome-system-design-resources",
      "description": "Learn System Design concepts and prepare for interviews using free resources.",
      "language": "Java",
-     "stargazers_count": 44311,
+     "stargazers_count": 44328,
      "pushed_at": "2026-12-05T13:09:00Z",
      "topics": [
       "awesome",
@@ -1200,8 +1202,8 @@
      "html_url": "https://github.com/meta/astryx",
      "description": "An open source design system that's fully customizable and agent ready",
      "language": "TypeScript",
-     "stargazers_count": 38425,
-     "pushed_at": "2027-01-01T06:05:01Z",
+     "stargazers_count": 38461,
+     "pushed_at": "2027-01-01T19:38:02Z",
      "topics": []
     },
     {
@@ -1209,8 +1211,8 @@
      "html_url": "https://github.com/seaweedfs/seaweedfs",
      "description": "SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of files with O(1) disk access and effortless horizontal scaling.",
      "language": "Go",
-     "stargazers_count": 36876,
-     "pushed_at": "2027-01-01T06:46:38Z",
+     "stargazers_count": 36882,
+     "pushed_at": "2027-01-01T19:48:21Z",
      "topics": [
       "blob-storage",
       "cloud-drive",
@@ -1224,8 +1226,8 @@
      "html_url": "https://github.com/heroui-inc/heroui",
      "description": "🚀 Beautiful, fast and modern React UI library. (Previously NextUI)",
      "language": "TypeScript",
-     "stargazers_count": 31508,
-     "pushed_at": "2026-12-31T15:20:49Z",
+     "stargazers_count": 31511,
+     "pushed_at": "2027-01-01T15:58:28Z",
      "topics": [
       "component-library",
       "components",
@@ -1238,7 +1240,7 @@
      "html_url": "https://github.com/liquidslr/system-design-notes",
      "description": "Notes of the book System Desgin Interview - An Insider's Guide",
      "language": "",
-     "stargazers_count": 30479,
+     "stargazers_count": 30490,
      "pushed_at": "2026-08-12T22:22:21Z",
      "topics": []
     }
@@ -1253,7 +1255,7 @@
      "html_url": "https://github.com/YILS-LIN/short-video-factory",
      "description": "一键生成产品营销与泛内容短视频，AI批量自动剪辑，高颜值跨平台桌面端工具 One click generation of product marketing and general content short videos, AI batch automatic cliping, beautiful cross platform desktop tool",
      "language": "TypeScript",
-     "stargazers_count": 6587,
+     "stargazers_count": 6596,
      "pushed_at": "2026-12-29T06:37:37Z",
      "topics": [
       "ai",
@@ -1268,7 +1270,7 @@
      "html_url": "https://github.com/ericosiu/ai-marketing-skills",
      "description": "Open-source AI marketing skills — growth experiments, sales pipeline, content ops, outbound, SEO, and finance automation",
      "language": "Python",
-     "stargazers_count": 4064,
+     "stargazers_count": 4068,
      "pushed_at": "2026-12-29T04:57:13Z",
      "topics": []
     },
@@ -1277,7 +1279,7 @@
      "html_url": "https://github.com/zhuyansen/new-term-radar",
      "description": "Daily radar for new AI terms: names of new models, products and repos, caught on X, Hugging Face, GitHub and sitemaps before keyword tools list them.",
      "language": "Python",
-     "stargazers_count": 2313,
+     "stargazers_count": 2314,
      "pushed_at": "2026-12-14T07:05:05Z",
      "topics": [
       "agent-skills",
@@ -1292,7 +1294,7 @@
      "html_url": "https://github.com/nexscope-ai/eCommerce-Skills",
      "description": "E-commerce skills for AI agents — product research, marketing automation, supply chain optimization, and business analytics for online sellers across Amazon, Shopify, Etsy, TikTok Shop, and all platforms.",
      "language": "Python",
-     "stargazers_count": 2014,
+     "stargazers_count": 2017,
      "pushed_at": "2026-12-31T07:35:59Z",
      "topics": [
       "agent-skills",
@@ -1337,7 +1339,7 @@
      "html_url": "https://github.com/seo-skills/seo-audit-skill",
      "description": "A comprehensive SEO audit command-line tool with 332 audit rules across 20 categories. Analyze any website for SEO best practices, Core Web Vitals, security headers, structured data, accessibility, and more.",
      "language": "TypeScript",
-     "stargazers_count": 1338,
+     "stargazers_count": 1339,
      "pushed_at": "2026-12-31T13:08:59Z",
      "topics": [
       "claude",
@@ -1352,7 +1354,7 @@
      "html_url": "https://github.com/PhialsBasement/LibreCrawl",
      "description": "Free desktop SEO crawler - open source alternative to Screaming Frog and similar tools. Crawl websites, analyze links, extract SEO data, and export results without subscription fees. Fully customizable and extensible!",
      "language": "Python",
-     "stargazers_count": 1208,
+     "stargazers_count": 1209,
      "pushed_at": "2026-12-30T14:53:24Z",
      "topics": [
       "desktop-app",
@@ -1382,7 +1384,7 @@
      "html_url": "https://github.com/StJudeWasHere/seonaut",
      "description": "Open source SEO audit tool.",
      "language": "Go",
-     "stargazers_count": 903,
+     "stargazers_count": 904,
      "pushed_at": "2026-10-08T08:57:11Z",
      "topics": [
       "crawler",
